@@ -12,6 +12,10 @@ Code and trained models for **Familiarity-Aware Score Adjustment for Recommendat
 
 The three-seed means summarize the original experiments. Each record in [models.json](models.json) gives the original individual test score, frozen validation parameter, downloadable components and SHA-256 digests. KuaiLive seed 43 scored **0.36887**. All weights are tensor-only SafeTensors files. [Download the weights on Hugging Face](https://huggingface.co/LiangChen121212/familiarity-aware-recommendation).
 
+### Release verification
+
+We reloaded the exported tensors on CPU with PyTorch 2.15.0 and evaluated complete TEST splits using the published scoring code. Twitch reproduced all three original NDCG@20 values to six decimals on 44,221 requests. On VTuber, all three results were within 0.000006 of the original scores on 23,759 requests. For seed 42, Yambda returned **0.10519** on 4,599 users (original **0.10516**), and KuaiRec returned **0.03450** on 89,616 requests (original **0.03434**). KuaiRec samples noise on the evaluation device. For KuaiLive, we verified both seed 43 weight files against the original checkpoints, loaded them into the public model classes, and scored a sample input. Its published score comes from the original full test. All 20 Hub weight files were verified against the SHA-256 values in the manifest.
+
 ## Replay a trained model
 
 Use Python 3.11. The public replay program loads each component strictly and checks its digest. Inputs are reconstructed from the corresponding public release. Keep the original item and user indexing, split boundaries and candidate eligibility rules.
