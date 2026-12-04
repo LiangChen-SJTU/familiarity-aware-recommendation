@@ -1,0 +1,235 @@
+{
+  "vtuber": {
+    "42": {
+      "familiar_probability": 0.98,
+      "test_ndcg": 0.8499853075800274,
+      "cutoff": 20,
+      "components": {
+        "unified": {
+          "file": "vtuber/seed-42/unified.safetensors",
+          "sha256": "e0c451648eeaf496b73efa6bddbcc6e448717a7bb475f32429d1c0981e1204a2",
+          "size": 684352,
+          "source_checkpoint_sha256": "c1fec13e2da33c37eb9b51bf670db75515b44f65bd7223031e5393d6ec09ef6f"
+        },
+        "auxiliary": {
+          "file": "vtuber/seed-42/auxiliary.safetensors",
+          "sha256": "bce95a613229be8c99a3908a6563d541f5e9d10bb81a8adab0d82700007bb5a6",
+          "size": 684352,
+          "source_checkpoint_sha256": "126e9bd2cc51ce259bf5aebf5f9a09eaa6931a820df86b319deba2a0fbcec783"
+        }
+      }
+    },
+    "43": {
+      "familiar_probability": 0.98,
+      "test_ndcg": 0.8496964078797485,
+      "cutoff": 20,
+      "components": {
+        "unified": {
+          "file": "vtuber/seed-43/unified.safetensors",
+          "sha256": "370319eb027d4fb8b7e0a36c81e4b2766de0af0fd7c89264f64bf236a8bb4d1f",
+          "size": 684352,
+          "source_checkpoint_sha256": "d2610f73d106d759ef5971a9a5bbb2c38f6533a9042e025aa884c4427b8210e1"
+        },
+        "auxiliary": {
+          "file": "vtuber/seed-43/auxiliary.safetensors",
+          "sha256": "75daaf108386270e826bba32382ce36f521972969a20429e0e31a8fc23e4e46b",
+          "size": 684352,
+          "source_checkpoint_sha256": "8547b1071d6ca49f746d1227abdfa8b101f962caa8f40551469bfdaec135e443"
+        }
+      }
+    },
+    "44": {
+      "familiar_probability": 0.98,
+      "test_ndcg": 0.8481065034098914,
+      "cutoff": 20,
+      "components": {
+        "unified": {
+          "file": "vtuber/seed-44/unified.safetensors",
+          "sha256": "76c6f11e7ea2698d597ef5bda4a6ad02f61b507fd92398a7b267c8c2d770db4e",
+          "size": 684352,
+          "source_checkpoint_sha256": "60fd058076d7edf7cbae2bba3ec47d2e8ebb89f2add0c01d52a5fc03ae23b4ba"
+        },
+        "auxiliary": {
+          "file": "vtuber/seed-44/auxiliary.safetensors",
+          "sha256": "26594e181f196b90887ef45c83c9d5c7c19a85153ecb75c037ca9ba455a43a63",
+          "size": 684352,
+          "source_checkpoint_sha256": "a2ac0e758e524369e5733018fd539c9e02c4bbd1ddb2f295cfbf7b9fdc0b8594"
+        }
+      }
+    }
+  },
+  "yambda": {
+    "42": {
+      "familiar_offset": 12.0,
+      "test_ndcg": 0.10516419700336227,
+      "cutoff": 10,
+      "components": {
+        "sasrec": {
+          "file": "yambda/seed-42/sasrec.safetensors",
+          "sha256": "2311f481f221b8cf467150bb3fcde6641434cc7f36299443fa5a14c4237fc4cc",
+          "size": 324766568,
+          "source_checkpoint_sha256": "8bfa4d2299628d94c6dc8037420c8e00493b7fb4e591f1045a8bb1deb3bafbe7"
+        }
+      }
+    },
+    "43": {
+      "familiar_offset": 11.0,
+      "test_ndcg": 0.10602778591893507,
+      "cutoff": 10,
+      "components": {
+        "sasrec": {
+          "file": "yambda/seed-43/sasrec.safetensors",
+          "sha256": "b06c13fd2ee45fb7ef599259075d87b8c6e7c359bf79f1644e2f0d3381956ff9",
+          "size": 324766568,
+          "source_checkpoint_sha256": "918494af6dcc86d782286253971efc13d0f1d3096a5f4f570fd5adce8e1047b6"
+        }
+      }
+    },
+    "44": {
+      "familiar_offset": 12.0,
+      "test_ndcg": 0.10617669752672237,
+      "cutoff": 10,
+      "components": {
+        "sasrec": {
+          "file": "yambda/seed-44/sasrec.safetensors",
+          "sha256": "fbe15454bc40125c35a6bc8bd9a5791e86f28d25b24a11ba78dc97f4bb8dc8b1",
+          "size": 324766568,
+          "source_checkpoint_sha256": "a17a2beac13d304f8cfeca2c0e5ecb4ce3dccb40f555797eb0af21650bea8c73"
+        }
+      }
+    }
+  },
+  "kuairec": {
+    "42": {
+      "familiar_offset": 6.25,
+      "test_ndcg": 0.03434034675097462,
+      "cutoff": 20,
+      "components": {
+        "ta-rec": {
+          "file": "kuairec/seed-42/ta-rec.safetensors",
+          "sha256": "c34a54ebef4c4b3c67b9447d68e40ba0fba2039588b401a12d0c3cbc897a3163",
+          "size": 8413636,
+          "source_checkpoint_sha256": "1685af0bd69fcfb7a5d62ded86e8ce4b04de8df618d221714718a4eda8018d2e"
+        }
+      }
+    },
+    "43": {
+      "familiar_offset": 5.25,
+      "test_ndcg": 0.03903278286507299,
+      "cutoff": 20,
+      "components": {
+        "ta-rec": {
+          "file": "kuairec/seed-43/ta-rec.safetensors",
+          "sha256": "9e258f64dbf484935950f3666bbc6251f09b32cc7a5ee05d95f215a5a4d559fa",
+          "size": 8413636,
+          "source_checkpoint_sha256": "6031060df552bfb2bf61707a6744cfe7d6d88c6ac55bf15c85389168fdf9271a"
+        }
+      }
+    },
+    "44": {
+      "familiar_offset": 6.75,
+      "test_ndcg": 0.03307170175397865,
+      "cutoff": 20,
+      "components": {
+        "ta-rec": {
+          "file": "kuairec/seed-44/ta-rec.safetensors",
+          "sha256": "3cdf2091809e2e31c3c8e7cd0a015b3a4a0cfde234ddab29ec4d5d9e784c32c3",
+          "size": 8413636,
+          "source_checkpoint_sha256": "0597a273692c66fa081d20009b80537e303549ba36b33342437d836ffe02d027"
+        }
+      }
+    }
+  },
+  "kuailive": {
+    "42": {
+      "familiar_probability": 0.8,
+      "test_ndcg": 0.3697625498402793,
+      "cutoff": 20,
+      "components": {}
+    },
+    "43": {
+      "familiar_probability": 0.76,
+      "test_ndcg": 0.36887110087152297,
+      "cutoff": 20,
+      "components": {
+        "return": {
+          "file": "kuailive/seed-43/return.safetensors",
+          "sha256": "77176d4b2df1668832760a56945f7794a3f72c321499d1a1d4593f44c3109a86",
+          "size": 231957928,
+          "source_checkpoint_sha256": "2c36932c3c90b93fa4c6a72013bac2460d9aed876e611ad181ec50645588480d"
+        },
+        "explore": {
+          "file": "kuailive/seed-43/explore.safetensors",
+          "sha256": "166a9f68af0b613582bc8052d4a3442c130b5a75161d508c8b595c0dedfb2a19",
+          "size": 231957928,
+          "source_checkpoint_sha256": "85cbeda5f8b3312e9b965d44ed85a66018d0e0f22d307b354fe0313fd6074950"
+        }
+      }
+    },
+    "44": {
+      "familiar_probability": 0.78,
+      "test_ndcg": 0.3683836367525527,
+      "cutoff": 20,
+      "components": {}
+    }
+  },
+  "twitch": {
+    "43": {
+      "familiar_probability": 0.98,
+      "test_ndcg": 0.6107540632752689,
+      "cutoff": 20,
+      "components": {
+        "narm-return": {
+          "file": "twitch/seed-43/narm-return.safetensors",
+          "sha256": "af38044241b0863457d47667b94887795b0bd61819a2887ea65fb2e9b1e26be3",
+          "size": 41797152,
+          "source_checkpoint_sha256": "3e493b728671335e45baa061e254dd7b8765efd659facb12ea6d7d50d1b987f6"
+        },
+        "hgn-explore": {
+          "file": "twitch/seed-43/hgn-explore.safetensors",
+          "sha256": "f56c680de9898476d221785c0d85758f6e29c6cb67c33eda29276d92298f0a87",
+          "size": 108903768,
+          "source_checkpoint_sha256": "0034ed53046e18bc556f62e3c3fc708323030e5e1691c3cb749e29e8aa9bfd8b"
+        }
+      }
+    },
+    "44": {
+      "familiar_probability": 0.98,
+      "test_ndcg": 0.6125623982428595,
+      "cutoff": 20,
+      "components": {
+        "narm-return": {
+          "file": "twitch/seed-44/narm-return.safetensors",
+          "sha256": "d99deecf6c854400b8169c19ae172fbafc461e22a452567f71696dc90f520282",
+          "size": 41797152,
+          "source_checkpoint_sha256": "2c4d6d334261336cf55c59962bd6cfebd4ee4f4a0d46e5ef2b188b55bacfb9d4"
+        },
+        "hgn-explore": {
+          "file": "twitch/seed-44/hgn-explore.safetensors",
+          "sha256": "3788903a5148a2b2b7136ee7fbdc602a11e33b07ef28281c380eff70ae7cda11",
+          "size": 108903768,
+          "source_checkpoint_sha256": "3be9b00c1f5615ba8af82609e192aadbbdba88ab9fc93ccb015af2990fa5598a"
+        }
+      }
+    },
+    "42": {
+      "familiar_probability": 0.98,
+      "test_ndcg": 0.6127298227010863,
+      "cutoff": 20,
+      "components": {
+        "narm-return": {
+          "file": "twitch/seed-42/narm-return.safetensors",
+          "sha256": "8d2f314172589d53f12b953db549ac41213ae71b4080ee42e6019f06656db729",
+          "size": 41797152,
+          "source_checkpoint_sha256": "d318e14ca6d9a4a78398fec6519865da571a2902ee9a3590094bf96b8007b116"
+        },
+        "hgn-explore": {
+          "file": "twitch/seed-42/hgn-explore.safetensors",
+          "sha256": "aabd1416a133127320ac031aadf6aadb2db7e61624d7b5b5048b4fe52070df7f",
+          "size": 108903768,
+          "source_checkpoint_sha256": "c0ebacac2e6d06718be7506db52545c52fe6a1ce2af6939a0f31d89a2652ba04"
+        }
+      }
+    }
+  }
+}

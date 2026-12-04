@@ -1,0 +1,17 @@
+{
+  "assets": {
+    "vtuber": {
+      "manifest_sha256": "b5c266547dc5998e573b7cedfbcfbcbb27ac2db5cff608895f31b0efcdf6ff07",
+      "cache_sha256": "c68bb7403384a33f48f6f194d3678e03c18a9da3b6bfb784c912bef3848e97f5"
+    }
+  },
+  "training": {
+    "lr": 0.001,
+    "weight_decay": 1e-06,
+    "max_epochs": 100,
+    "patience": 10,
+    "batch": 1024,
+    "micro": 32,
+    "eval_batch": 64
+  }
+}

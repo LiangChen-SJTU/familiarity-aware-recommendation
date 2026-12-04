@@ -1,0 +1,160 @@
+{
+  "time": 1793771206.866466,
+  "users": 7176,
+  "authors": 6480,
+  "times": 11527758,
+  "input_video_vocabulary": 7795,
+  "input_author_vocabulary": 6094,
+  "catalog": 6640,
+  "queries": 2908106,
+  "pad": 0,
+  "unknown": 1,
+  "bos": 2,
+  "cache_files": {
+    "author_raw_ids.npy": {
+      "md5": "fc9c9983e180a44fe4659c037516aacc",
+      "sha256": "aea4a21093628594c78f4c5a29f1b141ebf59cf009e6064eeeb601b1d0f1082d",
+      "bytes": 51968
+    },
+    "catalog_author_tokens.npy": {
+      "md5": "eae5063ef7cc28e0a01961bbad46202a",
+      "sha256": "2877a3437f2899808c925d4ca40c92083b2f4e74fc93a3340b337f1a75310103",
+      "bytes": 26688
+    },
+    "catalog_first_time.npy": {
+      "md5": "f213facc4bd03bfe0aa54d4f912e5d55",
+      "sha256": "a3631a7efd79fe1b1aa79cf9f0e34c25e3cdbc85475e6fbf4cfd170ac913cace",
+      "bytes": 26688
+    },
+    "catalog_video_tokens.npy": {
+      "md5": "7444d007d946c5f350bdac5a862cfd99",
+      "sha256": "471fa4a2d95f32e01409b0d03e8e8da096ba0bc591332f3f77fb8ca20d890157",
+      "bytes": 26688
+    },
+    "effective_pair_time_keys.npy": {
+      "md5": "f08b236a3fd27fc340a7941133f79ded",
+      "sha256": "591b99c78fba662cb863f13e94a8047b89085dc35ebb2824204bb8867bb843ca",
+      "bytes": 46586648
+    },
+    "effective_rows.npy": {
+      "md5": "cfab473957f7b4af59ad8288efc4edb4",
+      "sha256": "f4132e2f6d412f1b4c1991882574826697ee9608c81231918e4cbd8f8804c3c8",
+      "bytes": 46586648
+    },
+    "eligible_users.npy": {
+      "md5": "8ad4ceaeddca49c8e578dcb67d7b1711",
+      "sha256": "3e9791311dad9bdb898d4734b579b34c72b7b56d8fdd5f2ae4f39dd8aa23ea12",
+      "bytes": 57520
+    },
+    "events.npy": {
+      "md5": "017cce291c659c8c8d28cd46e2db6a96",
+      "sha256": "14e5087b073667beddf4b5019cc147a8533491a3de5fbaa609699ffeceadb0fc",
+      "bytes": 647639528
+    },
+    "history_author_tokens.npy": {
+      "md5": "b314b748c17abaedbdb51d47c373cab3",
+      "sha256": "47462b086689ec6f207263fd6f60a95f93d7e7091a6ae2e4ff2e867eb3a08f19",
+      "bytes": 23293388
+    },
+    "history_video_tokens.npy": {
+      "md5": "3a04aa09d8a025811d328a25eea3662d",
+      "sha256": "b68d5d6da25089b4df8573712cd5eb1023cf3d2d45595dc3318449f07893416e",
+      "bytes": 23293388
+    },
+    "input_author_indices.npy": {
+      "md5": "090e47990513763b85568ceab8bc1e27",
+      "sha256": "dc333b0533ba55b5ae0592ca962f07b890b77ad7c1651677905e2c2030025a92",
+      "bytes": 24492
+    },
+    "input_video_ids.npy": {
+      "md5": "2353afa4b3d884323c4481761e71d12c",
+      "sha256": "15e4f18f38dd8a801d8510decabb891c86bdea667e79ea048e364b0f0372628c",
+      "bytes": 31296
+    },
+    "pair_start_offsets.npy": {
+      "md5": "476d500d1addeaf7998de5ac27d62e61",
+      "sha256": "79546fb82f700c9ebe52d422047b343ea019bbf77e4d8920a02e7b5fb37fa463",
+      "bytes": 186002048
+    },
+    "queries.npy": {
+      "md5": "dc317c523b854e40d884ed9f47fa9430",
+      "sha256": "a50cbde1430b25df395234a41090aa30b07fdbef93247d95b070f041cfc08e6d",
+      "bytes": 203567932
+    },
+    "query_target_duration_ms.npy": {
+      "md5": "04b281535575e3730aa99c6fe7f8a041",
+      "sha256": "8386664d8863373c02f3d3345252ca98e23aa9ea3b747ff771aed7dff8e4f972",
+      "bytes": 23264976
+    },
+    "query_target_index.npy": {
+      "md5": "7dea790bb53f785ece43694c525fd0a3",
+      "sha256": "3e285613fee18816a2b5c373813aa5325ebb5fa8510226c83ae526788c58b8ff",
+      "bytes": 11632552
+    },
+    "query_time_index.npy": {
+      "md5": "6aea511a94a09ec0102f3a1b4817d647",
+      "sha256": "d637f39fb1419ea8fd683369b6deab0bfed3386f85532495a754516462ccdd9d",
+      "bytes": 11632552
+    },
+    "test_query_ids.npy": {
+      "md5": "5077e7767f37063dfdc4b0ba58aed559",
+      "sha256": "e9656c0b79e6222be7ddca915fb5859bb56701fd7196c2bf93811e5734576775",
+      "bytes": 717056
+    },
+    "times.npy": {
+      "md5": "019ed567508f114846defbca25665105",
+      "sha256": "116f9da966c6c57df9e330aa3983ee76faf61a449b2ac3260488d357e193d84f",
+      "bytes": 92222192
+    },
+    "train_query_ids.npy": {
+      "md5": "477ee0a0fcab2d6203e8ce22712d2ec3",
+      "sha256": "a5010ac765f82bccaac7b1c70547ba59c89ec790329f8d3b44d46c542b760917",
+      "bytes": 21981048
+    },
+    "train_target_support.npy": {
+      "md5": "962e9442d5cbdcfdf4ff7fbf6a993a67",
+      "sha256": "f0f761ca0c50aa7d9ade4b5499b8d2ba5deee6eef859dabb12e7c8ffa84b75b2",
+      "bytes": 85952
+    },
+    "train_video_positive_counts.npy": {
+      "md5": "7d94f6753e572545512142ed46424076",
+      "sha256": "e6941b6df8b2b60ab8ab54311da5eedccc2745d79c30225e6a95ed13d0968610",
+      "bytes": 85952
+    },
+    "user_author_first_exposure.npy": {
+      "md5": "664f2705aebee1567020f1dcfc48bc9a",
+      "sha256": "c2b1d3cc2e47a958d5dc224a8594ea14a8c82186a595d49091f675677b2ed9e9",
+      "bytes": 186002048
+    },
+    "user_video_first_time.npy": {
+      "md5": "2ad86df87cf02a2aeb17b5c3ff2a6571",
+      "sha256": "e9c6cb341e80aa50a3013a2b33129bbf8323f2f7c43aa73e619bfcc2d7f02b5a",
+      "bytes": 190594688
+    },
+    "valid_query_ids.npy": {
+      "md5": "729b33c436f4c303598cf6790ee7e097",
+      "sha256": "0e31da67fd6dfce7378b5f2f9851dc34e458ba9ebad8a381af58f7d1ab3b9e61",
+      "bytes": 567128
+    },
+    "video_author_index.npy": {
+      "md5": "5992982ee651d0d7ecbc5a9433d9ce60",
+      "sha256": "1b7b116cfff3aa07bdf32584135bab17128c848fdebd3c73c3b63ec980fbf93d",
+      "bytes": 43040
+    },
+    "video_author_raw.npy": {
+      "md5": "39c5d7c21d0bc448b7c33f6954664564",
+      "sha256": "f6f6a5ae7df57e4626c943f3c3a1a124312a62f9e112657d168040422268acc7",
+      "bytes": 85952
+    },
+    "video_first_seen.npy": {
+      "md5": "7df7446308fbce7c9837756ae16391aa",
+      "sha256": "2d82c4e23c71246f2d02e433a296aea6ecb8a8d0e59fa0ec9fdff0306fc2b6ba",
+      "bytes": 85952
+    },
+    "warm_video_ids.npy": {
+      "md5": "3bc8674fabc058e1bc0eb3b6a75304ca",
+      "sha256": "af9f1530db18012fbb3decf9ff7a397a259a17cf2ab2ac2b8e11b4fdf1b2c560",
+      "bytes": 26688
+    }
+  }
+}

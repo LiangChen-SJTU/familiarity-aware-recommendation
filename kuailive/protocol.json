@@ -1,0 +1,20 @@
+{
+  "training": {
+    "effective_batch": 1024,
+    "micro_batch": 16,
+    "lr": 0.001,
+    "weight_decay": 1e-06,
+    "hidden": 64,
+    "window": 50,
+    "dropout": 0,
+    "layers": 1,
+    "heads": 4,
+    "clip_norm": 5,
+    "precision": "fp32",
+    "eval_batch": 16
+  },
+  "max_epochs": 100,
+  "patience": 10,
+  "data_manifest_sha256": "bc996510809761bb8e25073f6c4a430d32d93172f95c11c88cc033d472b3cac5",
+  "cache_manifest_sha256": "1875d08136867e21e00d12ea0d409d9261452fa73e1eb7de2ac5e0e8b5f9540e"
+}

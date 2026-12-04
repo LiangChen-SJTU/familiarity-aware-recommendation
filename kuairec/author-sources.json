@@ -1,0 +1,14 @@
+{
+  "Modules.py": {
+    "url": "https://raw.githubusercontent.com/maowenyu-11/TA-Rec/878ce36b0f65048bbcc6356904f71a3a0ad63131/Modules_ori.py",
+    "sha256": "089649e0d21ddb00dc6ca4ddd12b626ccd3766da16806da8f151a8e2d20d9a16"
+  },
+  "main.py": {
+    "url": "https://raw.githubusercontent.com/maowenyu-11/TA-Rec/878ce36b0f65048bbcc6356904f71a3a0ad63131/main.py",
+    "sha256": "5475e673ce241e76d96682683857357f459098af850cd9c30e650579b060cd47"
+  },
+  "finetune.py": {
+    "url": "https://raw.githubusercontent.com/maowenyu-11/TA-Rec/878ce36b0f65048bbcc6356904f71a3a0ad63131/finetune.py",
+    "sha256": "be4989a8b064dc73bb1d7aa1d49dbda1bb448590afb35c0a797d64c36bdb2c43"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "assets": {
+    "active_checkpoints.npy": "f92c3f67fb4cec8bddfd60077356104a519eb407882fb478af05e3c3bf540fd5",
+    "active_extra_count.npy": "fdf9e5ce120383f20f6fc270b437935dcc8bd0e717a091670355ab4f8b7a4cb7",
+    "active_extra_i.npy": "e26b373fc625b21fce30a31e57e3f8533bd19c8c160b8375c631e9ae347e5f54",
+    "active_extra_offsets.npy": "ec472282cfc3bd89fc456177ce6cb2a0d86cd09d12541be42cbe6c17edd3d4ba",
+    "active_origin.npy": "abbc016c54009ecad105df7fa2494cb642c0286600ffef0457e78551a7a511fa",
+    "authors.npy": "454ecb10975351d867229c32a3ab2e8e1ba2df2a058825b42f614a1366503ee4",
+    "eval_candidates.npy": "afdf5ad52e8bfd8efb9d320328fab94fdd22cb4a7d9cd54ef656cfc7037f48d4",
+    "eval_indices.npy": "4bde3208d0b314e9c7063a74590baebf6b990445d1f61f4ec954f7720ee2ed51",
+    "eval_row.npy": "7633815d15f9dd3ffc5169be4768033c454ff9b275f4423aee6aee52b4b15872",
+    "i.npy": "688de1695a718df2ee257669549ea3552ca933aac18b5fdaf4482e7dff0fe945",
+    "is_return.npy": "db058db7c981569a51944773cafc924b42459b9417f484f3b7f97a5b8cfeaf6b",
+    "offsets.npy": "e002b35ce29caf3706cb70c53a3d849d0c15dc0ff2c19bf4e0a665f9f56fc219",
+    "position.npy": "b7bb5bce5a76aa00f5298c0589e8a25b6b3f937edccf8bd844103c1797f068db",
+    "positive_active.npy": "e99ab3662fde6b80b99902e0ce2875b4e23e8bb0507cd67395692e9349034b9a",
+    "raw_row.npy": "084f193ed3268ec43cd3a1464f3a9e532a0adf65579dc5c819c0132237ab8732",
+    "room_end_i.npy": "41422c956a6e4906e85fb252bc49204360b9d3e3fbf4e3fc83532265c6f2184b",
+    "room_end_t.npy": "ca23f9bc4ddec289827a619613ad4c856e15a86a85fd7348ccd84d7bc4bd6d18",
+    "room_start_i.npy": "854dae6fe34150a533838dc10a4a368aeab306f88521cb8b6416fc8417a39a24",
+    "room_start_t.npy": "51694d6d71df75be21a8caa9d3b63d1a8cc68488495c239d7729ca59d8f49ab6",
+    "split.npy": "d6981a5a8a6f33add5662a172e2a60924c8067bef518f7a33802097aa51aba98",
+    "time.npy": "62a92d8f56a8f43694a7d1052a1de61604d7b4127185bc688a20372571863ddb",
+    "u.npy": "c5aba539fa5dfedeb8779c821c6584a37561b356f4bdcc9b18cd32fdf2210d78",
+    "users.npy": "312446ea3e3cb3925384cfd77abb2b3a62d722c7704b53c18a55e061cbc65e07"
+  },
+  "cache": {
+    "ends.npy": "ce91fd0a664dd451f61c7a72e930b9ef6f8fe1023df36c34aa28534e48675375",
+    "strict_repeat.npy": "db058db7c981569a51944773cafc924b42459b9417f484f3b7f97a5b8cfeaf6b",
+    "window_repeat.npy": "3b4ce9109250f1966343dd452a796fcba1478b4cb29d03486b0340a47710fb9c",
+    "neighbors.npy": "2891aa98e2267c33eefa747e4b4a25beea667816763d4278e91c03e2ff4733b1",
+    "neighbor_sim.npy": "5408c893241918983496ce6ee242b446d2ab23bd1937316e21f4ec9244d1dde2",
+    "popularity.npy": "69cc27907074cdd70a10ad408cd22cc098f63724ea12c473851b407c02e1160f"
+  }
+}
