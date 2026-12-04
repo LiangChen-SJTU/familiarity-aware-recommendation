@@ -1,10 +1,13 @@
 """Official SASRec-128 with separate validation / full fits and a familiarity offset."""
-import argparse,importlib.util,json,sys
+import argparse,hashlib,importlib.util,json,sys
 from pathlib import Path
 import torch
 HERE=Path(__file__).resolve().parent
 UP=HERE/'official'/'benchmarks'
 def imports():
+    metric=UP/'yambda/evaluation/metrics.py'
+    if not metric.is_file() or hashlib.sha256(metric.read_bytes()).hexdigest()!='4744dc464e58be1e0b5677b96145894cf20268dbaa4122a864db1c007dbc6f9f':
+        raise RuntimeError('Run python setup_sources.py yambda to install the paper-era aggregate NDCG evaluator.')
     sys.path[:0]=[str(UP/'models'/'sasrec'),str(UP)]
     import data,science
     from model import SASRecEncoder
@@ -18,6 +21,7 @@ def train(a):
     native.main.main(args=['--exp_name',a.stage,'--data_dir',str(a.assets),'--checkpoint_dir',str(a.output),'--size','50m','--interaction','listens','--seed',str(a.seed),'--embedding_dim','128'],standalone_mode=False)
 def measure(a,cfg,state,stage):
     data,science,Encoder=imports()
+    if torch.device(a.device).type=='cuda':torch.set_float32_matmul_precision('high')
     from resident import Evaluation
     from yambda.evaluation.ranking import Ranked,Targets
     from yambda.evaluation.metrics import calc_metrics

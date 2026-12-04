@@ -98,5 +98,7 @@ python yambda/reproduce.py test --assets data/yambda --output runs/y-42 --seed 4
 python replay.py yambda --assets data/yambda --weights weights --seed 42 --device cuda
 ```
 
+The benchmark uses two source revisions. The model, sampler and split come from `dd6f3a1`. For the paper's NDCG, the evaluation sums discounted gains across users, then divides by the sum of ideal gains. The setup command installs the corresponding historical evaluator and checks its digest. [Paper-era Yambda metric source](https://huggingface.co/datasets/yandex/yambda/blob/8d9639616d4d66f197e0d53d93f9656de0b36ff2/benchmarks/yambda/evaluation/metrics.py).
+
 The weights repository contains the full-stage Yambda fit. The two training commands above rebuild both stages. Third-party code and datasets retain their respective upstream terms.
 
